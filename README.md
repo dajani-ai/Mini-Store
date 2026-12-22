@@ -1,6 +1,4 @@
-# Mini Store: starter
-
-The HTML and CSS are downloaded. I wrote the JavaScript.
+# Mini Store
 
 ## Run it
 
