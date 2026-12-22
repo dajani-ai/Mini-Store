@@ -1,6 +1,6 @@
 # Mini Store: starter
 
-The HTML and CSS are finished. You write the JavaScript.
+The HTML and CSS are downloaded. I wrote the JavaScript.
 
 ## Run it
 
@@ -19,9 +19,6 @@ Opening the file by double-clicking will not work, because the project uses modu
 ## The API
 
 `https://dummyjson.com/products?limit=30`
-
-Open it in your browser first. It answers with an object; the array of products is inside `products`.
-The fields you need from each product: `id`, `title`, `price`, `category`, `thumbnail`.
 
 ## Elements already in the page
 
